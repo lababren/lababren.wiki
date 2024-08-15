@@ -10,7 +10,9 @@ App Outline
           ii.	Optional sync to other apps.
      b.	Hydration Tracking
           i.	Manual input of fluid tracking
-          ii.	Sync with smart bottles for optional automatic fluid tracking
+          ii.	Sync with smart bottles for opt
+[Hydration App Outline.docx](https://github.com/user-attachments/files/16629491/Hydration.App.Outline.docx)
+ional automatic fluid tracking
           iii.	Daily water tracking with auto-reset for next day
      c.	User defined reminders and notifications
      d.	Integration with Wearables & Smart Devices
