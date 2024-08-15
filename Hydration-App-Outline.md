@@ -2,6 +2,7 @@ App Outline
 
 1. Overview
      a.	Name: Stay Hydrated
+
      b.	Purpose: To assist users track daily fluid intake using goals and alerts.
      c.	Target Audience: Users who are concerned with proper hydration
 
